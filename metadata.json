@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Decentralized Academic Credential Verification Portal",
+  "description": "A user-friendly interface for a conceptual Polkadot parachain designed for issuing, viewing, and verifying tamper-proof academic credentials. This frontend simulates interaction with the DACV blockchain for the Polkadot Hackathon 2025.",
+  "requestFramePermissions": []
+}
